@@ -1,9 +1,8 @@
 import React from 'react';
-
 const AboutMe = () => {
     return (
         <div>
-            About Me
+            About me
         </div>
     );
 };
