@@ -47,7 +47,7 @@ const Contact = () => {
                 </select>
 
                 <label htmlFor="subject">Subject</label>
-                <textarea id="subject" name="subject" rows="5" cols="50" rows="5" placeholder="Write something.."></textarea>
+                <textarea id="subject" name="subject" rows="5" cols="50" placeholder="Write something.."></textarea>
 
                 <input type="submit" value="Submit"/>
 
