@@ -4,17 +4,20 @@ import Main from "./components/Main.jsx";
 import Footer from "./components/Footer.jsx";
 import {navItems} from "./utils/constants.js";
 import {useState} from "react";
+import {SWContext} from "./utils/context.js";
 
 function App() {
     const [page, setPage] = useState(navItems[0]);
-  return (
+    return (
 
-      <div className="container-fluid">
-          <Header changePage={setPage} />
-          <Main page={page}/>
-          <Footer />
-      </div>
-  )
+        <div className="container-fluid">
+            <SWContext value={{page, setPage}}>
+                <Header />
+                <Main />
+                <Footer/>
+            </SWContext>
+        </div>
+    )
 }
 
 export default App

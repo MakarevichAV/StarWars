@@ -1,9 +1,9 @@
-import React, {useEffect} from 'react';
+import {useEffect, useState} from 'react';
 import './Contact.css';
 import {baseUrl} from "../../utils/constants.js";
 
 const Contact = () => {
-    const [planetList, setPlanetList] = React.useState([]);
+    const [planetList, setPlanetList] = useState([]);
     useEffect(() => {
         const data = localStorage.getItem('planets');
         const time_planets = localStorage.getItem('time_planets');
